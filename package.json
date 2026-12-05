@@ -1,0 +1,72 @@
+{
+  "name": "elnemer-devtools",
+  "displayName": "ElNeMeR DevTools \u2014 Offline JSON, JWT, SQL & UUIDv7 Workbench",
+  "description": "Zero-dependency offline developer tools inside VS Code: JSON to TypeScript/Pydantic/Go, JWT security auditor, UUIDv7 generator, SQL index advisor, and .env secret scanner.",
+  "version": "1.0.0",
+  "publisher": "elnemer",
+  "author": {
+    "name": "Eng. Mahmoud Bek ElNemer",
+    "url": "https://elnemer-ai.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ElNeMeR70/elnemer-vscode-devtools.git"
+  },
+  "homepage": "https://tools.elnemer-ai.com/dev/",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Formatters",
+    "Linters",
+    "Snippets"
+  ],
+  "keywords": [
+    "json",
+    "typescript",
+    "pydantic",
+    "jwt",
+    "uuidv7",
+    "sql",
+    "dotenv",
+    "devtools"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "elnemer.jsonToTypes",
+        "title": "ElNeMeR: Convert Selected JSON to TypeScript / Pydantic / Go"
+      },
+      {
+        "command": "elnemer.decodeJwt",
+        "title": "ElNeMeR: Decode & Audit Selected JWT Token Offline"
+      },
+      {
+        "command": "elnemer.insertUuidV7",
+        "title": "ElNeMeR: Insert Time-Sortable UUIDv7 at Cursor"
+      },
+      {
+        "command": "elnemer.sha256Selection",
+        "title": "ElNeMeR: Compute SHA-256 & Base64URL of Selection"
+      },
+      {
+        "command": "elnemer.sqlIndexAdvisor",
+        "title": "ElNeMeR: Analyze SQL Query & Suggest Composite Index"
+      },
+      {
+        "command": "elnemer.auditDotEnv",
+        "title": "ElNeMeR: Audit .env File for Exposed Secrets"
+      },
+      {
+        "command": "elnemer.openWebStudio",
+        "title": "ElNeMeR: Open 60-Tool Live Browser DevTools Studio"
+      }
+    ]
+  }
+}
